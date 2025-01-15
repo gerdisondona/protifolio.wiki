@@ -34,7 +34,13 @@
 ![image](https://github.com/user-attachments/assets/846bd91c-7db2-40d1-84b7-f809cce982df)
 ## Extração
 ![image](https://github.com/user-attachments/assets/1f37c86f-537f-403f-9458-1d3ae87efc74)
-
+## Notificação
+![image](https://github.com/user-attachments/assets/201139f3-30ea-4ed5-a6f7-0577b0565300)
+## Deltas +- 30
+![image](https://github.com/user-attachments/assets/6e70c523-2a43-427c-8a79-47a2b41249c6)
+## Snapshot - +- 40
+![image](https://github.com/user-attachments/assets/367b29e1-7e79-4cd0-8548-d560c651ad7a)
+ 
 ***
 * E-mail: gerdison.dona@gmail.com
 * Telefone: +55 (91) 98354-5823
