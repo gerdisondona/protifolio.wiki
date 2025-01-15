@@ -20,11 +20,12 @@
 
 # Habilidades Técnicas e Pessoais
 ## Habilidades Técnicas:
-- Linguagens de Programação: Python, SQL, [outras relevantes].
-- Tecnologias de Big Data: Hadoop, Spark, [outras].
-- Bancos de Dados: MySQL, PostgreSQL, [outros].
-- Ferramentas de ETL: [Ferramentas específicas].
-- Visualização de Dados: Tableau, Power BI, [outras].
+- Linguagens de Programação: Python, SQL.
+- Tecnologias: Apache Spark, Delta Lake, Databricks, Azure (Storage).
+- Bancos de Dados: Oracle, SQL Server.
+- Ferramentas de ETL: Datafactore, Databricks.
+- Visualização de Dados: Metabase.
+
 ## Habilidades Pessoais:
 - Pensamento Analítico.
 - Resolução de Problemas.
@@ -33,13 +34,18 @@
 - Adaptabilidade.
 
 # Projetos ou Realizações
-## Projeto: PSIM - Analityc
-## Descrição: 
-* Implementei um pipeline de dados automatizado que integrou [número] de fontes de dados, melhorando a eficiência operacional em [X]%.
+## Projeto: PSIM - Módulo de Análise de Dados
+## Descrição: Módulo de Análise de Dados
+* Implementei um pipeline de dados automatizado que integrou fonte de dado Oracle e externa, melhorando a eficiência operacional das agencia bancaria.
+## Arquitetura
+![image](https://github.com/user-attachments/assets/846bd91c-7db2-40d1-84b7-f809cce982df)
+## Extração
+![image](https://github.com/user-attachments/assets/1f37c86f-537f-403f-9458-1d3ae87efc74)
 
-E-mail: [gerdison.dona@gmail.com]
-Telefone: [+55 (91) 98354-5823]
-LinkedIn: [https://www.linkedin.com/in/gerdison-dona-junior/]
-Datbricks: [https://credentials.databricks.com/profile/gerdisondona547089/wallet]
+***
+* E-mail: gerdison.dona@gmail.com
+* Telefone: +55 (91) 98354-5823
+* LinkedIn: https://www.linkedin.com/in/gerdison-dona-junior/
+* Datbricks: https://credentials.databricks.com/profile/gerdisondona547089/wallet
 
 
