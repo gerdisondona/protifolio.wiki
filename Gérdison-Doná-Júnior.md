@@ -1,5 +1,5 @@
 # Resumo
-* Profissional com mais de 10 anos de experiência na área de tecnologia.
+* Profissional com mais de 15 anos de experiência na área de tecnologia.
 * Desde de 2021 sou um engenheiro de dados com sólida experiência em sendo de segurança bancaria, especializado em Databricks, Datafactores e Metabase. Minha paixão é transformar dados brutos em insights valiosos para impulsionar decisões estratégicas.
 
 # Experiência Profissional
