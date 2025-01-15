@@ -29,7 +29,7 @@
 
 # Projetos
 ## Projeto: PSIM - Módulo de Análise de Dados
-* Implementação do ETL que faz gestão de dados do projetos, extraindo dados base Oracle e persistindo em tabelas Delta do Spark.
+* Implementação do ETL que faz gestão de dados do projetos com volumetria de 30 bilhões de registros, extraindo de bases de dados Oracle e persistindo em tabelas Delta particionadas do Spark.
 ## Arquitetura
 ![image](https://github.com/user-attachments/assets/846bd91c-7db2-40d1-84b7-f809cce982df)
 ## Extração
