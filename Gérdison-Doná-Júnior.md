@@ -1,6 +1,6 @@
 # Resumo
 * Profissional com mais de 15 anos de experiência na área de tecnologia.
-* Desde de 2021 sou um engenheiro de dados com sólida experiência em sendo de segurança bancaria, especializado em Databricks, Datafactores e Metabase. Minha paixão é transformar dados brutos em insights valiosos para impulsionar decisões estratégicas.
+* Desde de 2021 sou um engenheiro de dados com sólida experiência em sendo de segurança bancaria, cliente Banco do Brasil, especializado em Databricks/Spark, Azure/Datafactor e Metabase.
 
 # Experiência Profissional
 ## BB Tecnologia e Serviços (2018 – Atual)
@@ -26,17 +26,10 @@
 - Ferramentas de ETL: Datafactore, Databricks.
 - Visualização de Dados: Metabase.
 
-## Habilidades Pessoais:
-- Pensamento Analítico.
-- Resolução de Problemas.
-- Comunicação Eficaz.
-- Trabalho em Equipe.
-- Adaptabilidade.
 
-# Projetos ou Realizações
+# Projetos
 ## Projeto: PSIM - Módulo de Análise de Dados
-## Descrição: Módulo de Análise de Dados
-* Implementei um pipeline de dados automatizado que integrou fonte de dado Oracle e externa, melhorando a eficiência operacional das agencia bancaria.
+* Implementação do ETL que faz gestão de dados do projetos, extraindo dados base Oracle e persistindo em tabelas Delta do Spark.
 ## Arquitetura
 ![image](https://github.com/user-attachments/assets/846bd91c-7db2-40d1-84b7-f809cce982df)
 ## Extração
